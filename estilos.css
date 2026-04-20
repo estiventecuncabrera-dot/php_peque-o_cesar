@@ -1,0 +1,14 @@
+body{
+background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5rg1i2Rs3LEYWd1l4Vy_UCpmGHEPzO4Oorw&s);
+background-repeat: no-repeat;
+background-size: cover;
+}
+.formul{
+max-width: 700px;
+margin: auto;
+margin-top: 40px;
+padding: 25px;
+background: rgb(255, 255, 255);
+border-radius: 10px;
+box-shadow: 0px 0px 12px rgb(0, 0, 0);
+}
